@@ -1,0 +1,5 @@
+{
+  "name": "Data Processing Copilot",
+  "description": "AI-assisted tool for generating Python data cleaning scripts, Excel formulas, and previewing datasets.",
+  "requestFramePermissions": []
+}
